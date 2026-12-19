@@ -98,3 +98,18 @@ The suite covers model failures, write restrictions, timeout handling, approval 
 ## License
 
 No license has been selected yet. Add one before distributing or accepting outside contributions.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["tabz-software-development-team-"]
+    root --> n0["agents/ (9 files): Project file"]
+    root --> n1["tools/ (4 files): Project file"]
+    root --> n2["tests/ (2 files): Automated tests"]
+    root --> n3["evals/ (1 files): Project file"]
+    root --> n4["modelfiles/ (1 files): Project file"]
+    root --> n5["prompts/ (1 files): Project file"]
+```
